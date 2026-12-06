@@ -27,7 +27,7 @@ cp -r ./dist/ ~/.config/kitty/themes/
 ```conf
 # ~/.config/kitty/kitty.conf
 
-include rose-pine.conf
+include themes/rose-pine.conf
 ```
 
 Check out our functions to [toggle theme from shell](#toggle-theme-from-shell).
